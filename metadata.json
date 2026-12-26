@@ -1,0 +1,6 @@
+{
+  "name": "TeleCast",
+  "description": "Transmite videos, fotos, música y enlaces desde tu celular hacia cualquier Smart TV con Android 7.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
